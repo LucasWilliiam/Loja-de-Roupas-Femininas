@@ -4,7 +4,7 @@
   Este código é para Loja de Roupas Femininas. 
   ## Running the code
 
-  Run `npm i` to install the dependencies.
+  Rode `npm i` para instalar as dependências.
 
-  Run `npm run dev` to start the development server.
+  Rode `npm run dev` No terminal para iniciar a apresentação do projeto.
   
